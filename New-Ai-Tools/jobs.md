@@ -2,6 +2,7 @@
 
 1. [Apply Hero](https://www.applyhero.ai/) — Upload a resume, set your job preferences, and let our AI automatically customize and apply to thousands of jobs.
 2. [Jobscan](https://www.jobscan.co/) — Optimize your resume, improve LinkedIn, track applications, and find jobs
+3. [ResumeAI](https://withresumeai.com/) — Free ATS checker (3/day anonymous, 10/day free account), AI resume builder, State of ATS 2026 (738 employers / 704 portal-verified; Workday 37.9%), live job-seeker leaderboard (paid placement/visibility)
 3. [Sesame](https://www.sesame.com/research/crossing_the_uncanny_valley_of_voice#demo) — AI voice assistant. Use it for interview or English speaking practice. Just click and use
 4. [Resume.io](https://resume.io/) — Simplify resume creation with AI, templates, and instant error-checking.
 5. [Typegrow](https://typegrow.com/) — Grow Your LinkedIn Audience 10x Faster With AI
